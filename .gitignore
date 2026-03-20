@@ -39,9 +39,8 @@ testem.log
 __screenshots__/
 
 # Environment files - NEVER commit API keys or secrets
-/src/environments/
-# Exception: keep example file
-!/src/environments/environment.example.ts
+/src/environments/environment.ts
+/src/environments/environment.prod.ts
 .env
 .env.local
 .env.*.local
